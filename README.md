@@ -5,7 +5,7 @@
 <a href="https://github.com/sapuutra27"><img src="https://img.shields.io/badge/GitHub-sapuutra27-0d0221?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://youtube.com/@saputraa_duatuju"><img src="https://img.shields.io/badge/YouTube-saputraa__duatuju-ff0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://discord.gg/3guzzRax"><img src="https://img.shields.io/badge/Discord-Join%20Server-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-<a href="https://www.instagram.com/putrrtwsvn"><img src="https://img.shields.io/badge/Instagram-putrrtwsvn-c13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://www.instagram.com/_sapuut"><img src="https://img.shields.io/badge/Instagram-__sapuut-c13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 
 </div>
 
